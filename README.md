@@ -1,54 +1,121 @@
-<div align="center">
-  
-  ![GitHub repo size](https://img.shields.io/github/repo-size/codewithsadee/pfolio)
-  ![GitHub stars](https://img.shields.io/github/stars/codewithsadee/pfolio?style=social)
-  ![GitHub forks](https://img.shields.io/github/forks/codewithsadee/pfolio?style=social)
-[![Twitter Follow](https://img.shields.io/twitter/follow/codewithsadee_?style=social)](https://twitter.com/intent/follow?screen_name=codewithsadee_)
-  [![YouTube Video Views](https://img.shields.io/youtube/views/P-Auxj7aNfQ?style=social)](https://youtu.be/P-Auxj7aNfQ)
+# Pravalika Jedla | Personal Portfolio
 
-  <br />
-  <br />
+Welcome to my personal portfolio repository! This website showcases my technical skills, academic background, internships, projects, and achievements as an aspiring Software Developer.
 
-  <h2 align="center">Personal Portfolio Website</h2>
+## About Me
 
-  A fully responsive personal portfolio website, <br />Responsive for all devices, build using HTML, CSS, and JavaScript.
+I am an Information Technology undergraduate at **MLR Institute of Technology, Hyderabad**, passionate about software development, problem-solving, and building practical applications.
 
-  <a href="https://codewithsadee.github.io/pfolio/"><strong>➥ Live Demo</strong></a>
+I enjoy working with Java, Spring Boot, web technologies, databases, and AI-powered solutions. I am continuously learning new technologies and improving my software engineering skills.
 
-</div>
+## Portfolio Website
 
-<br />
+My portfolio highlights:
 
-### Demo Screeshots
+- Professional introduction and background
+- Technical skills and areas of expertise
+- Academic and personal projects
+- Internship experience
+- Education and achievements
+- Resume and contact information
 
-![Pfolio Desktop Demo](./readme-images/desktop.png "Desktop Demo")
+## Technologies Used
 
-### Prerequisites
+- **Frontend:** HTML5, CSS3, JavaScript
+- **Tools:** Visual Studio Code, Git, GitHub
+- **Version Control:** Git and GitHub
 
-Before you begin, ensure you have met the following requirements:
+## Technical Skills
 
-* [Git](https://git-scm.com/downloads "Download Git") must be installed on your operating system.
+- **Programming Languages:** Java, Python, SQL
+- **Backend Development:** Spring Boot, REST APIs, JDBC
+- **Frontend Development:** HTML, CSS, JavaScript, React
+- **Databases:** MySQL
+- **AI & Automation:** LangGraph, FastAPI, Playwright, OpenCV, MediaPipe
+- **Core Concepts:** Data Structures and Algorithms, Object-Oriented Programming, DBMS
 
-### Run Locally
+## Featured Projects
 
-To run **Pfolio** locally, run this command on your git bash:
+### 1. Tallyn / PayFlow
+An intelligent UPI-based payment processing system focused on biometric security and smart expense monitoring.
 
-Linux and macOS:
+**Technologies:** Java, Spring Boot, React, MySQL
 
-```bash
-sudo git clone https://github.com/codewithsadee/pfolio.git
-```
+[View Repository](https://github.com/SujaySAK777/Tallyn)
 
-Windows:
+### 2. Java-Based Full Stack Task Reminder and Tracking Application
+A task management application developed to help users create, organize, track, and manage tasks with automated reminders.
 
-```bash
-git clone https://github.com/codewithsadee/pfolio.git
-```
+**Technologies:** Java, Spring Boot, MySQL, HTML, CSS
 
-### Contact
+[View Repository](https://github.com/PravalikaJedla77/Java-Based-Full-Stack-Task-Reminder-and-Tracking-Application)
 
-If you want to contact with me you can reach me at [Twitter](https://www.twitter.com/codewithsadee).
+### 3. AI-Based Website Testing Agent
+An AI-powered website testing project that uses browser automation and workflow orchestration to support website testing and analysis.
 
-### License
+**Technologies:** Python, FastAPI, LangGraph, Playwright
 
-This project is **free to use** and does not contains any license.
+### 4. Hand Gesture Volume Controller
+A computer vision application that uses hand gestures to control system volume.
+
+**Technologies:** Python, OpenCV, MediaPipe, pycaw
+
+## Internship Experience
+
+- **Infosys Springboard – Full Stack Internship:** Worked on a Java and Spring Boot-based task reminder and tracking application, including backend development and REST APIs.
+- **Student Tribe – AI Internship:** Worked on image annotation, labeling, and computer vision dataset preparation.
+
+## Education
+
+**B.Tech – Information Technology**  
+MLR Institute of Technology, Hyderabad  
+2023 – 2027 | CGPA: 8.90/10
+
+**Intermediate – MPC**  
+Trinity Junior College, Karimnagar  
+2021 – 2023 | Marks: 980
+
+## Achievements
+
+- Winner – Tech Fest Project Presentation, Katalyst India 2026
+- Finalist – Reboot the Earth Hackathon, 2025
+- Finalist – Zenit'24, 2024
+- NPTEL Cloud Computing – Elite Badge, 2025
+- Participant – Smart India Hackathon, 2025
+- Katalyst Scholar
+
+## Connect With Me
+
+- **GitHub:** [PravalikaJedla77](https://github.com/PravalikaJedla77)
+- **LinkedIn:** [Pravalika Jedla](https://linkedin.com/in/pravalika-jedla)
+
+## Run Locally
+
+To run this portfolio on your computer:
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/PravalikaJedla77/My-Portfolio.git
+   ```
+
+2. Navigate to the project folder:
+
+   ```bash
+   cd My-Portfolio
+   ```
+
+3. Open `index.html` in your browser.
+
+Alternatively, open the folder in Visual Studio Code and use the Live Server extension.
+
+## License and Credits
+
+This portfolio is customized from an HTML portfolio template by **CodeWithSadee**.
+
+The original template is distributed under the MIT License. The original copyright and license notices are retained in the repository's `LICENSE` file.
+
+---
+
+Thank you for visiting my portfolio!  
+Feel free to explore my projects and connect with me.
